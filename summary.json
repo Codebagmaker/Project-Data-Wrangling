@@ -1,0 +1,89 @@
+{
+  "data_mentah": 6157,
+  "data_bersih": 1580,
+  "penapisan": [
+    {
+      "Tahap": "Judul tidak kosong",
+      "Awal": 6157,
+      "Dibuang": 1,
+      "Sisa": 6156
+    },
+    {
+      "Tahap": "Status Released",
+      "Awal": 6156,
+      "Dibuang": 0,
+      "Sisa": 6156
+    },
+    {
+      "Tahap": "Tahun rilis 2020\u20132025",
+      "Awal": 6156,
+      "Dibuang": 0,
+      "Sisa": 6156
+    },
+    {
+      "Tahap": "tmdb_id unik",
+      "Awal": 6156,
+      "Dibuang": 0,
+      "Sisa": 6156
+    },
+    {
+      "Tahap": "imdb_id unik (non-null)",
+      "Awal": 6156,
+      "Dibuang": 0,
+      "Sisa": 6156
+    },
+    {
+      "Tahap": "budget >= USD 10.000",
+      "Awal": 6156,
+      "Dibuang": 4430,
+      "Sisa": 1726
+    },
+    {
+      "Tahap": "revenue >= USD 10.000",
+      "Awal": 1726,
+      "Dibuang": 83,
+      "Sisa": 1643
+    },
+    {
+      "Tahap": "Durasi tersedia",
+      "Awal": 1643,
+      "Dibuang": 22,
+      "Sisa": 1621
+    },
+    {
+      "Tahap": "Durasi >= 40 menit",
+      "Awal": 1621,
+      "Dibuang": 41,
+      "Sisa": 1580
+    }
+  ],
+  "model_terbaik": "Tuned RF",
+  "evaluasi_uji": {
+    "Accuracy": 0.680379746835443,
+    "Precision": 0.722972972972973,
+    "Recall": 0.6407185628742516,
+    "F1": 0.6793650793650794,
+    "F1 kelas 0": 0.6813880126182965,
+    "F1 macro": 0.680376545991688
+  },
+  "feature_importance": {
+    "Popularitas": {
+      "MDI": 0.4331145554603778,
+      "Permutation F1 macro": 0.14070418069932866,
+      "\u00b1 std": 0.022319015694811383,
+      "Permutation accuracy": 0.1404008438818565
+    },
+    "Anggaran": {
+      "MDI": 0.278523515871754,
+      "Permutation F1 macro": 0.06724148177421077,
+      "\u00b1 std": 0.014453407399027835,
+      "Permutation accuracy": 0.06708860759493666
+    },
+    "Genre (20 kolom)": {
+      "MDI": 0.28836192866786814,
+      "Permutation F1 macro": -0.006275264100067986,
+      "\u00b1 std": 0.014115562706286939,
+      "Permutation accuracy": -0.0063291139240506744
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Kriteria,Nilai,Status
+"Accuracy uji > 52,7%",0.680379746835443,Terpenuhi
+"F1 kelas berhasil >= 0,60",0.6793650793650794,Terpenuhi
+"F1 kelas belum impas >= 0,60",0.6813880126182965,Terpenuhi
+"Recall kelas berhasil >= 0,60",0.6407185628742516,Terpenuhi
+"Std F1 CV <= 0,05",0.0396671978666975,Terpenuhi
+Selisih F1 latih–uji <= 0.15,0.057976692786819384,Terpenuhi

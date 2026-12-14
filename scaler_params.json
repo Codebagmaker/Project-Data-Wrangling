@@ -1,0 +1,14 @@
+{
+  "budget_log_mm": {
+    "source": "budget_log",
+    "min": 9.210440366976517,
+    "max": 20.13771666878046,
+    "test_out_of_range": 1
+  },
+  "popularity_log_mm": {
+    "source": "popularity_log",
+    "min": 0.0,
+    "max": 5.604614228743279,
+    "test_out_of_range": 0
+  }
+}
